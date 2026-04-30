@@ -1,0 +1,11 @@
+print("Pasos para preparar una torta")
+print("~~~~~~~~Ingredientes~~~~~~~~")
+ingredientes= ["4 huevos","300gr de azucar","150gr de manteca", "300gr de harina leudante","1/2 taza de leche","Esencia de vainilla"]
+print(ingredientes)
+print("~~~~~~~~Preparación~~~~~~~~")
+print("Paso 1: Precalienta el horno a 180°C y enmanteca/enharina un molde de 18/22cm")
+print("Paso 2: Bate la manteca a temperatura ambiente con el azúcar hasta que esté cremosa")
+print("Paso 3: Agrega los huevos uno a uno, batiendo bien y luego agrega la esencia de vainilla")
+print("Paso 4: Incorpora la harina tamizada alternando con la leche , mezclando con movimientos envolventes")
+print("Paso 5: Vierte la mezcla en el molde y hornea durante 40-45 minutos.No abras el horno antes de los 30 minutos")
+print("Paso 6: Pincha con un palillo, si sale seco,esta lista. Deja endriar antes de desmoldar")

@@ -1,0 +1,8 @@
+print("~~~~~~~~Pasos para confeccionar una prenda de vestir~~~~~~~~")
+print ("1.Diseño: Dibujar el boceto y definir las medidas.")
+print("2.Patronaje: Crear los moldes en papel segun las tallas.")
+print("3.Corte: Colocar los moldes sobre la tela y cortar las piezas.")
+print("4.Hilvanado: Unir las piezas con puntadas largas para probar el calce.")
+print("5.Costura: Coser definitivamente las uniones (hombros,costados,mangas).")
+print("6.Terminaciones: Hacer el dobladillo (ruedo) y pulir el cuello.")
+print("7.Planchado: Planchar las costuras para un acabado profesional.")
